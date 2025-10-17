@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BitInt Explorer</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <!-- 主题切换按钮，固定右上角 -->
+  <button id="theme-toggle" aria-label="切换主题" title="切换白天/黑夜">🌙</button>
+  <main class="container">
+    <h1>BitInt Explorer</h1>
+    <p class="lead">
+      点击下面某个位格可在 0/1 之间切换，或直接编辑右侧十六进制/下方十进制数值。用于建立对各种整数类型的位级直觉。
+      参考：<a target="_blank" href="https://en.wikipedia.org/wiki/Binary_number">二进制数</a>、
+      <a target="_blank" href="https://en.wikipedia.org/wiki/Signed_number_representations">有符号数表示</a>、
+      <a target="_blank" href="https://en.wikipedia.org/wiki/Two%27s_complement">补码</a>、
+      <a target="_blank" href="https://en.cppreference.com/w/c/language/arithmetic_types">C数据类型</a>
+    </p>
+
+    <div id="blocks"></div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
